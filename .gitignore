@@ -1,0 +1,31 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local CLI credentials and tokens
+.lark-cli/
+.opencli/
+*.token
+*token*.json
+*secret*.json
+
+# Runtime artifacts
+tmp/
+temp/
+*.log
+payload*.json
+patch*.json
+base-auth.png
+
+# Exports / spreadsheets generated during experiments
+*.xlsx
+*.xls
+*.csv
+*.ndjson
+
+# Node / Python local artifacts
+node_modules/
+__pycache__/
+.venv/
+venv/
